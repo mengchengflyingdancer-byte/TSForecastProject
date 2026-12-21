@@ -1,0 +1,384 @@
+2026:
+  - name: 3·8妇女节
+    holiday_date: 3月8日(周日)
+    vacation_start_end: 适逢公休假日，不再补假
+  - name: 520表白日
+    holiday_date: 5月20日(周三)
+    vacation_start_end: 不放假
+  - name: 618购物节
+    holiday_date: 6月18日(周四)
+    vacation_start_end: 不放假
+  - name: 双十一购物节
+    holiday_date: 11月11日(周四)
+    vacation_start_end: 不放假
+  - name: 黑色星期五
+    holiday_date: 11月27日(周五)
+    vacation_start_end: 不放假
+  - name: 双十二购物节
+    holiday_date: 12月12日(周日)
+    vacation_start_end: 不放假
+  - name: 西方情人节
+    holiday_date: 2月14日(周六)
+    vacation_start_end: 不放假
+  - name: 七夕节
+    holiday_date: 8月19日(周三)
+    vacation_start_end: 不放假
+  - name: 母亲节
+    holiday_date: 5月10日(周日)
+    vacation_start_end: 不放假
+  - name: 父亲节
+    holiday_date: 6月21日(周日)
+    vacation_start_end: 不放假
+  - name: 圣诞节
+    holiday_date: 12月25日(周六)
+    vacation_start_end: 不放假
+
+2025:
+  - name: 3·8妇女节
+    holiday_date: 3月8日(周六)
+    vacation_start_end: 适逢公休假日，不再补假
+  - name: 520表白日
+    holiday_date: 5月20日(周二)
+    vacation_start_end: 不放假
+  - name: 618购物节
+    holiday_date: 6月18日(周三)
+    vacation_start_end: 不放假
+  - name: 双十一购物节
+    holiday_date: 11月11日(周二)
+    vacation_start_end: 不放假
+  - name: 黑色星期五
+    holiday_date: 11月28日(周五)
+    vacation_start_end: 不放假
+  - name: 双十二购物节
+    holiday_date: 12月12日(周五)
+    vacation_start_end: 不放假
+  - name: 西方情人节
+    holiday_date: 2月14日(周五)
+    vacation_start_end: 不放假
+  - name: 七夕节
+    holiday_date: 8月29日(周五)
+    vacation_start_end: 不放假
+  - name: 母亲节
+    holiday_date: 5月11日(周日)
+    vacation_start_end: 不放假
+  - name: 父亲节
+    holiday_date: 6月15日(周日)
+    vacation_start_end: 不放假
+  - name: 圣诞节
+    holiday_date: 12月25日(周四)
+    vacation_start_end: 不放假
+
+2024:
+  - name: 3·8妇女节
+    holiday_date: 3月8日(周五)
+    vacation_start_end: 女性放假半天
+  - name: 520表白日
+    holiday_date: 5月20日(周一)
+    vacation_start_end: 不放假
+  - name: 618购物节
+    holiday_date: 6月18日(周二)
+    vacation_start_end: 不放假
+  - name: 双十一购物节
+    holiday_date: 11月11日(周一)
+    vacation_start_end: 不放假
+  - name: 黑色星期五
+    holiday_date: 11月29日(周五)
+    vacation_start_end: 不放假
+  - name: 双十二购物节
+    holiday_date: 12月12日(周四)
+    vacation_start_end: 不放假
+  - name: 西方情人节
+    holiday_date: 2月14日(周三)
+    vacation_start_end: 不放假
+  - name: 七夕节
+    holiday_date: 8月10日(周六)
+    vacation_start_end: 不放假
+  - name: 母亲节
+    holiday_date: 5月12日(周日)
+    vacation_start_end: 不放假
+  - name: 父亲节
+    holiday_date: 6月16日(周日)
+    vacation_start_end: 不放假
+  - name: 圣诞节
+    holiday_date: 12月25日(周三)
+    vacation_start_end: 不放假
+
+2023:
+  - name: 3·8妇女节
+    holiday_date: 3月8日(周三)
+    vacation_start_end: 女性放假半天
+  - name: 520表白日
+    holiday_date: 5月20日(周六)
+    vacation_start_end: 不放假
+  - name: 618购物节
+    holiday_date: 6月18日(周日)
+    vacation_start_end: 不放假
+  - name: 双十一购物节
+    holiday_date: 11月11日(周六)
+    vacation_start_end: 不放假
+  - name: 黑色星期五
+    holiday_date: 11月24日(周五)
+    vacation_start_end: 不放假
+  - name: 双十二购物节
+    holiday_date: 12月12日(周二)
+    vacation_start_end: 不放假
+  - name: 西方情人节
+    holiday_date: 2月14日(周二)
+    vacation_start_end: 不放假
+  - name: 七夕节
+    holiday_date: 8月22日(周二)
+    vacation_start_end: 不放假
+  - name: 母亲节
+    holiday_date: 5月14日(周日)
+    vacation_start_end: 不放假
+  - name: 父亲节
+    holiday_date: 6月18日(周日)
+    vacation_start_end: 不放假
+  - name: 圣诞节
+    holiday_date: 12月25日(周一)
+    vacation_start_end: 不放假
+
+2022:
+  - name: 3·8妇女节
+    holiday_date: 3月8日(周二)
+    vacation_start_end: 女性放假半天
+  - name: 520表白日
+    holiday_date: 5月20日(周五)
+    vacation_start_end: 不放假
+  - name: 618购物节
+    holiday_date: 6月18日(周六)
+    vacation_start_end: 不放假
+  - name: 双十一购物节
+    holiday_date: 11月11日(周五)
+    vacation_start_end: 不放假
+  - name: 黑色星期五
+    holiday_date: 11月25日(周五)
+    vacation_start_end: 不放假
+  - name: 双十二购物节
+    holiday_date: 12月12日(周一)
+    vacation_start_end: 不放假
+  - name: 西方情人节
+    holiday_date: 2月14日(周一)
+    vacation_start_end: 不放假
+  - name: 七夕节
+    holiday_date: 8月4日(周四)
+    vacation_start_end: 不放假
+  - name: 母亲节
+    holiday_date: 5月8日(周日)
+    vacation_start_end: 不放假
+  - name: 父亲节
+    holiday_date: 6月19日(周日)
+    vacation_start_end: 不放假
+  - name: 圣诞节
+    holiday_date: 12月25日(周日)
+    vacation_start_end: 不放假
+
+2021:
+  - name: 3·8妇女节
+    holiday_date: 3月8日(周一)
+    vacation_start_end: 女性放假半天
+  - name: 520表白日
+    holiday_date: 5月20日(周四)
+    vacation_start_end: 不放假
+  - name: 618购物节
+    holiday_date: 6月18日(周五)
+    vacation_start_end: 不放假
+  - name: 双十一购物节
+    holiday_date: 11月11日(周四)
+    vacation_start_end: 不放假
+  - name: 黑色星期五
+    holiday_date: 11月26日(周五)
+    vacation_start_end: 不放假
+  - name: 双十二购物节
+    holiday_date: 12月12日(周日)
+    vacation_start_end: 不放假
+  - name: 西方情人节
+    holiday_date: 2月14日(周日)
+    vacation_start_end: 不放假
+  - name: 七夕节
+    holiday_date: 8月14日(周六)
+    vacation_start_end: 不放假
+  - name: 母亲节
+    holiday_date: 5月9日(周日)
+    vacation_start_end: 不放假
+  - name: 父亲节
+    holiday_date: 6月20日(周日)
+    vacation_start_end: 不放假
+  - name: 圣诞节
+    holiday_date: 12月25日(周六)
+    vacation_start_end: 不放假
+
+2020:
+  - name: 3·8妇女节
+    holiday_date: 3月8日(周日)
+    vacation_start_end: 适逢公休假日，不再补假
+  - name: 520表白日
+    holiday_date: 5月20日(周三)
+    vacation_start_end: 不放假
+  - name: 618购物节
+    holiday_date: 6月18日(周四)
+    vacation_start_end: 不放假
+  - name: 双十一购物节
+    holiday_date: 11月11日(周三)
+    vacation_start_end: 不放假
+  - name: 黑色星期五
+    holiday_date: 11月27日(周五)
+    vacation_start_end: 不放假
+  - name: 双十二购物节
+    holiday_date: 12月12日(周六)
+    vacation_start_end: 不放假
+  - name: 西方情人节
+    holiday_date: 2月14日(周五)
+    vacation_start_end: 不放假
+  - name: 七夕节
+    holiday_date: 8月25日(周二)
+    vacation_start_end: 不放假
+  - name: 母亲节
+    holiday_date: 5月10日(周日)
+    vacation_start_end: 不放假
+  - name: 父亲节
+    holiday_date: 6月21日(周日)
+    vacation_start_end: 不放假
+  - name: 圣诞节
+    holiday_date: 12月25日(周五)
+    vacation_start_end: 不放假
+
+2019:
+  - name: 3·8妇女节
+    holiday_date: 3月8日(周五)
+    vacation_start_end: 女性放假半天
+  - name: 520表白日
+    holiday_date: 5月20日(周一)
+    vacation_start_end: 不放假
+  - name: 618购物节
+    holiday_date: 6月18日(周二)
+    vacation_start_end: 不放假
+  - name: 双十一购物节
+    holiday_date: 11月11日(周一)
+    vacation_start_end: 不放假
+  - name: 黑色星期五
+    holiday_date: 11月29日(周五)
+    vacation_start_end: 不放假
+  - name: 双十二购物节
+    holiday_date: 12月12日(周四)
+    vacation_start_end: 不放假
+  - name: 西方情人节
+    holiday_date: 2月14日(周四)
+    vacation_start_end: 不放假
+  - name: 七夕节
+    holiday_date: 8月7日(周三)
+    vacation_start_end: 不放假
+  - name: 母亲节
+    holiday_date: 5月12日(周日)
+    vacation_start_end: 不放假
+  - name: 父亲节
+    holiday_date: 6月16日(周日)
+    vacation_start_end: 不放假
+  - name: 圣诞节
+    holiday_date: 12月25日(周三)
+    vacation_start_end: 不放假
+
+2018:
+  - name: 3·8妇女节
+    holiday_date: 3月8日(周四)
+    vacation_start_end: 女性放假半天
+  - name: 520表白日
+    holiday_date: 5月20日(周日)
+    vacation_start_end: 不放假
+  - name: 618购物节
+    holiday_date: 6月18日(周一)
+    vacation_start_end: 不放假
+  - name: 双十一购物节
+    holiday_date: 11月11日(周日)
+    vacation_start_end: 不放假
+  - name: 黑色星期五
+    holiday_date: 11月23日(周五)
+    vacation_start_end: 不放假
+  - name: 双十二购物节
+    holiday_date: 12月12日(周三)
+    vacation_start_end: 不放假
+  - name: 西方情人节
+    holiday_date: 2月14日(周三)
+    vacation_start_end: 不放假
+  - name: 七夕节
+    holiday_date: 8月17日(周五)
+    vacation_start_end: 不放假
+  - name: 母亲节
+    holiday_date: 5月13日(周日)
+    vacation_start_end: 不放假
+  - name: 父亲节
+    holiday_date: 6月17日(周日)
+    vacation_start_end: 不放假
+  - name: 圣诞节
+    holiday_date: 12月25日(周二)
+    vacation_start_end: 不放假
+
+2017:
+  - name: 3·8妇女节
+    holiday_date: 3月8日(周三)
+    vacation_start_end: 女性放假半天
+  - name: 520表白日
+    holiday_date: 5月20日(周六)
+    vacation_start_end: 不放假
+  - name: 618购物节
+    holiday_date: 6月18日(周日)
+    vacation_start_end: 不放假
+  - name: 双十一购物节
+    holiday_date: 11月11日(周六)
+    vacation_start_end: 不放假
+  - name: 黑色星期五
+    holiday_date: 11月24日(周五)
+    vacation_start_end: 不放假
+  - name: 双十二购物节
+    holiday_date: 12月12日(周二)
+    vacation_start_end: 不放假
+  - name: 西方情人节
+    holiday_date: 2月14日(周二)
+    vacation_start_end: 不放假
+  - name: 七夕节
+    holiday_date: 8月28日(周一)
+    vacation_start_end: 不放假
+  - name: 母亲节
+    holiday_date: 5月14日(周日)
+    vacation_start_end: 不放假
+  - name: 父亲节
+    holiday_date: 6月18日(周日)
+    vacation_start_end: 不放假
+  - name: 圣诞节
+    holiday_date: 12月25日(周一)
+    vacation_start_end: 不放假
+
+2016:
+  - name: 3·8妇女节
+    holiday_date: 3月8日(周二)
+    vacation_start_end: 女性放假半天
+  - name: 520表白日
+    holiday_date: 5月20日(周五)
+    vacation_start_end: 不放假
+  - name: 618购物节
+    holiday_date: 6月18日(周六)
+    vacation_start_end: 不放假
+  - name: 双十一购物节
+    holiday_date: 11月11日(周五)
+    vacation_start_end: 不放假
+  - name: 黑色星期五
+    holiday_date: 11月25日(周五)
+    vacation_start_end: 不放假
+  - name: 双十二购物节
+    holiday_date: 12月12日(周一)
+    vacation_start_end: 不放假
+  - name: 西方情人节
+    holiday_date: 2月14日(周日)
+    vacation_start_end: 不放假
+  - name: 七夕节
+    holiday_date: 8月9日(周二)
+    vacation_start_end: 不放假
+  - name: 母亲节
+    holiday_date: 5月8日(周日)
+    vacation_start_end: 不放假
+  - name: 父亲节
+    holiday_date: 6月19日(周日)
+    vacation_start_end: 不放假
+  - name: 圣诞节
+    holiday_date: 12月25日(周日)
+    vacation_start_end: 不放假
